@@ -32,7 +32,7 @@ npm run resume:pdf -- --force # optional, with `preview` running: replace public
 - **Sound** is synthesized live with the Web Audio API (`src/lib/audio.ts`): no files to download or license. Rain + room tone, keyboard clicks, the zoom whoosh, CRT power-on, UI blips, and the achievement chime. Nothing plays before the first click or keypress.
 - **Achievements** (`src/lib/achievements.ts`): career ones unlock when the visitor reaches them (open Chapter 3 → First Blood, 10K Club, Speedrunner; inspect SignEase → Accessibility Hero). Visitor ones: Explorer (open every app), Completionist (every chapter), Secret Finder, Caffeine Addict, Up Up Down Down. Stored per browser, with a toast and chime on each unlock. The Achievements app shows the wall.
 - **Chapter 3 mini-game:** "Boss mechanic · try it" plays the barcode flow (paper → barcode → phone → record) and counts up to 10,000.
-- **Easter eggs:** the Terminal app (`help`, `ls projects`, `cat resume.txt`, `open <app>`, `play <chapter>`, `sudo hire mohammad`), the Konami code (↑↑↓↓←→←→BA → party mode), the Recycle Bin's `old_portfolio.html`, and clicking the mug five times.
+- **Easter eggs:** the Terminal app (a small file system built from `profile.ts`: `ls`, `cd projects`, `cat signease.txt`, `pwd`, `cd ~/apps` then `./inventory.exe`, Tab completion; plus `open <app>`, `play <chapter>`, `sudo hire mohammad`), the Konami code (↑↑↓↓←→←→BA → party mode), the Recycle Bin's `old_portfolio.html`, and clicking the mug five times.
 
 ## Routes
 
