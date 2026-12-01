@@ -212,7 +212,8 @@ export type Item = {
   achievementIds?: string[];
 };
 
-// TODO(Mohammad): add screenshots / 5–10 s loops (media), live demo links (demoUrl) and repos (repoUrl).
+// TODO(Mohammad): add screenshots / 5–10 s loops (media). Repo/demo links are in for the public repos;
+// SignEase, the IKS system and the forecaster have no public repo (add repoUrl/demoUrl if they get one).
 export const items: Item[] = [
   {
     id: "signease",
@@ -262,6 +263,8 @@ export const items: Item[] = [
       "A Laravel API asks a LLaMA model on Groq for recipes built around them.",
       "Recommendations come back personalized to you.",
     ],
+    // TODO(Mohammad): matched by its README ("Fridge to Fork": AI recipes from your ingredients). Confirm it's Sofretna.
+    repoUrl: "https://github.com/Alameh777/fridge-to-fork-",
   },
   {
     id: "fight-analytics",
@@ -277,6 +280,7 @@ export const items: Item[] = [
       "A Flask service turns the tracking into annotated footage and strike data.",
       "Coaches review it in a React + Laravel dashboard.",
     ],
+    repoUrl: "https://github.com/Alameh777/-fight-analytics",
   },
   {
     id: "forecaster",
@@ -309,6 +313,8 @@ export const items: Item[] = [
       "Bookings land in Supabase in real time.",
     ],
     chapterId: "violet",
+    demoUrl: "https://resort-chatbot.vercel.app",
+    repoUrl: "https://github.com/Alameh777/ResortChatbot",
   },
 ];
 
