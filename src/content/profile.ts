@@ -15,7 +15,7 @@ export const profile = {
   /** Mohammad's own PDF in public/. Set undefined to show "coming soon". */
   resumeUrl: "/resume.pdf" as string | undefined,
   summary:
-    "Full-stack software engineer and co-founder of Innovative Knowledge Solutions (IKS), building production web systems and applied AI tools with Laravel, React/TypeScript, and Python. Shipped a paid medical-records system end to end in 3 weeks.",
+    "Full-stack software engineer and co-founder of Innovative Knowledge Solutions (IKS), building production web systems and applied AI tools with Laravel, React/TypeScript, and Python. Shipped a paid medical-records system end to end in 3 weeks. Experienced in REST API design, relational databases (MySQL, PostgreSQL), LLM integration, and computer vision (MediaPipe).",
 };
 
 export type Role = {
