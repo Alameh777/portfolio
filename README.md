@@ -122,6 +122,7 @@ Set these in `.env` (or in your host's environment variables) before building:
 | `VITE_SITE_URL` | e.g. `https://alameh.dev`: absolute Open Graph image/URL tags, a canonical link, `sitemap.xml`, and robots.txt pointing at it |
 | `VITE_PLAUSIBLE_DOMAIN` | turns on Plausible analytics (privacy-friendly, no cookie banner needed). Leave empty for none |
 
+- **Vercel Web Analytics** is on (enabled for the `portfolio` project). The tracking script is added automatically to builds that run on Vercel and left out everywhere else. Visitors show up in the Vercel dashboard → portfolio → Analytics.
 - `public/og-image.jpg` (1200×630) is the link preview. It's a render of the title screen; re-shoot it when the room changes.
 - Both pages carry JSON-LD `Person`, Open Graph and Twitter tags.
 

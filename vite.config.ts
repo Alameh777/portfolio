@@ -71,6 +71,15 @@ function siteMeta(env: Record<string, string>): Plugin {
     transformIndexHtml(html, ctx) {
       const path = ctx.path.includes("resume") ? "/resume/" : "/";
       let out = html.replace("<!--canonical-->", site ? `<link rel="canonical" href="${site}${path}" />` : "");
+      // Vercel Web Analytics: the script is served by Vercel itself, so add it only to builds that
+      // run there (VERCEL=1). No npm package, ~1 KB, deferred: the zero-JS /resume/ page stays fast.
+      if (process.env.VERCEL && !ctx.server) {
+        out = out.replace(
+          "</head>",
+          `  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>\n` +
+            `    <script defer src="/_vercel/insights/script.js"></script>\n  </head>`
+        );
+      }
       if (plausible) {
         out = out.replace(
           "</head>",
