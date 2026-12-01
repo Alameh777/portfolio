@@ -1,6 +1,6 @@
 # Press Start: Mohammad Alameh
 
-3D story-mode portfolio. Full spec: [`PORTFOLIO_SPEC.md`](PORTFOLIO_SPEC.md). Model notes: [`docs/AVATAR.md`](docs/AVATAR.md).
+3D story-mode portfolio, live at **https://mohammad-alameh.vercel.app**. Full spec: [`PORTFOLIO_SPEC.md`](PORTFOLIO_SPEC.md). Model notes: [`docs/AVATAR.md`](docs/AVATAR.md).
 
 ## Run
 
