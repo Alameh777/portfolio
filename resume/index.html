@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0e1a" />
+    <title>Mohammad Alameh · Full-Stack Software Engineer · Resume</title>
+    <meta
+      name="description"
+      content="Resume of Mohammad Alameh, full-stack software engineer and co-founder of Innovative Knowledge Solutions: experience, projects and skills."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0e1a'/%3E%3Ctext x='16' y='22' font-family='monospace' font-weight='bold' font-size='14' text-anchor='middle' fill='%23ffcf5a'%3EMA%3C/text%3E%3C/svg%3E"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Mohammad Alameh · Resume" />
+    <meta property="og:description" content="Full-stack software engineer and co-founder of Innovative Knowledge Solutions: experience, projects and skills." />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.jpg" />
+    <meta property="og:url" content="%VITE_SITE_URL%/resume/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.jpg" />
+    <!--canonical-->
+    <!--jsonld-->
+  </head>
+  <body>
+    <div id="resume"><!--app--></div>
+    <script type="module" src="/src/fallback/main.tsx"></script>
+    <script>
+      // Show why we landed here (sent by the WebGL check). Plain script: the built page has no other JS.
+      addEventListener("DOMContentLoaded", function () {
+        var from = new URLSearchParams(location.search).get("from");
+        var el = document.getElementById("fallback-note");
+        var key = { "no-webgl": "noWebgl", "slow-gpu": "slowGpu" }[from];
+        if (el && key && el.dataset[key]) {
+          el.querySelector("[data-msg]").textContent = el.dataset[key];
+          el.hidden = false;
+        }
+      });
+    </script>
+  </body>
+</html>
